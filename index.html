@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>مُحلِّل البيانات وذكاء الأعمال</title>
+  <link rel="stylesheet" href="style.css" />
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <h1>لوحة تحليل البيانات وذكاء الأعمال (BI)</h1>
+      <p>ارفع ملف CSV (يحتوي على عمود للفئة وعمود للقيمة) لاستخراج المؤشرات والمخططات فوراً</p>
+    </header>
+
+    <section class="upload-section">
+      <input type="file" id="csvFile" accept=".csv" />
+      <button id="sampleBtn" type="button">تجربة بيانات جاهزة</button>
+    </section>
+
+    <section class="kpis" id="kpiSection" style="display:none;">
+      <div class="card">
+        <span>إجمالي القيم</span>
+        <strong id="totalVal">0</strong>
+      </div>
+      <div class="card">
+        <span>المتوسط</span>
+        <strong id="avgVal">0</strong>
+      </div>
+      <div class="card">
+        <span>أعلى فئة</span>
+        <strong id="topCategory">-</strong>
+      </div>
+      <div class="card">
+        <span>عدد السجلات</span>
+        <strong id="rowCount">0</strong>
+      </div>
+    </section>
+
+    <section class="chart-box" id="chartSection" style="display:none;">
+      <canvas id="biChart"></canvas>
+    </section>
+
+    <section class="table-box" id="tableSection" style="display:none;">
+      <h2>ملخص التجميع حسب الفئة</h2>
+      <table>
+        <thead>
+          <tr>
+            <th>الفئة</th>
+            <th>المجموع</th>
+            <th>النسبة المئوية</th>
+          </tr>
+        </thead>
+        <tbody id="summaryBody"></tbody>
+      </table>
+    </section>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
