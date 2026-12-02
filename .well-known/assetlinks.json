@@ -1,1 +1,8 @@
-
+[{
+      "relation": ["delegate_permission/common.handle_all_urls"],
+      "target": {
+        "namespace": "android_app",
+        "package_name": "io.github.abdopiho.twa",
+        "sha256_cert_fingerprints": ["EA:74:43:82:56:20:41:7D:33:6E:72:64:45:9B:FE:C7:F0:F4:CA:9E:63:B5:5E:5C:DB:6C:F3:71:EE:BB:9B:CB"]
+      }
+    }]
